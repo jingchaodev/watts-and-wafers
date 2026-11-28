@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-27T22:17:53Z",
+  "asof": "2026-11-28T21:16:44Z",
   "n_models": 476,
   "models": [
     {
@@ -451,6 +451,13 @@
       "context": 1000000
     },
     {
+      "id": "~moonshotai/kimi-latest",
+      "name": "MoonshotAI: Kimi Latest",
+      "prompt_usd_per_m": 0.1453,
+      "completion_usd_per_m": 12.2894,
+      "context": 1048576
+    },
+    {
       "id": "qwen/qwen3.8-max-prime",
       "name": "Qwen: Qwen3.8 Max Prime",
       "prompt_usd_per_m": 4.0,
@@ -504,13 +511,6 @@
       "name": "MoonshotAI: Kimi K3 (batch)",
       "prompt_usd_per_m": 2.28,
       "completion_usd_per_m": 11.4,
-      "context": 1048576
-    },
-    {
-      "id": "~moonshotai/kimi-latest",
-      "name": "MoonshotAI: Kimi Latest",
-      "prompt_usd_per_m": 0.1824,
-      "completion_usd_per_m": 11.0055,
       "context": 1048576
     },
     {
@@ -748,7 +748,7 @@
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "prompt_usd_per_m": 0.2403,
-      "completion_usd_per_m": 8.4023,
+      "completion_usd_per_m": 8.1523,
       "context": 1048576
     },
     {
@@ -841,6 +841,13 @@
       "prompt_usd_per_m": 0.875,
       "completion_usd_per_m": 7.0,
       "context": 400000
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "prompt_usd_per_m": 0.007,
+      "completion_usd_per_m": 6.8,
+      "context": 1048576
     },
     {
       "id": "mistralai/pixtral-large-2502",
@@ -1041,13 +1048,6 @@
     {
       "id": "openai/gpt-6-sol-pro:batch",
       "name": "OpenAI: GPT-6 Sol Pro (batch)",
-      "prompt_usd_per_m": 1.0,
-      "completion_usd_per_m": 5.0,
-      "context": 1050000
-    },
-    {
-      "id": "openai/gpt-6-sol:batch",
-      "name": "OpenAI: GPT-6 Sol (batch)",
       "prompt_usd_per_m": 1.0,
       "completion_usd_per_m": 5.0,
       "context": 1050000
