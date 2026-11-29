@@ -1,1 +1,1 @@
-{"cards": [{"key": "h100_price", "percentile": 87}, {"key": "availability", "percentile": 38}, {"key": "spot_discount", "percentile": 100}, {"key": "gen_ratio", "percentile": 44}, {"key": "token_growth", "percentile": 41}], "composite": {"index": 58.58, "label": "TIGHTENING"}}
+{"cards": [{"key": "h100_price", "percentile": 87}, {"key": "availability", "percentile": 38}, {"key": "spot_discount", "percentile": 100}, {"key": "gen_ratio", "percentile": 44}, {"key": "token_growth", "percentile": 41}], "composite": {"index": 58.53, "label": "TIGHTENING"}}

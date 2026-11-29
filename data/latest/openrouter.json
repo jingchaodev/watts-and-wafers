@@ -1,6 +1,6 @@
 {
-  "asof": "2026-11-28T21:16:44Z",
-  "n_models": 476,
+  "asof": "2026-11-29T21:26:20Z",
+  "n_models": 475,
   "models": [
     {
       "id": "openai/gpt-5.5-pro",
@@ -738,17 +738,17 @@
       "context": 1048576
     },
     {
+      "id": "moonshotai/kimi-k3.1-pro",
+      "name": "MoonshotAI: Kimi K3.1 Pro",
+      "prompt_usd_per_m": 0.253,
+      "completion_usd_per_m": 8.8,
+      "context": 1048576
+    },
+    {
       "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
       "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
       "prompt_usd_per_m": 4.35,
       "completion_usd_per_m": 8.7,
-      "context": 1048576
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro",
-      "name": "MoonshotAI: Kimi K3.1 Pro",
-      "prompt_usd_per_m": 0.2403,
-      "completion_usd_per_m": 8.1523,
       "context": 1048576
     },
     {
