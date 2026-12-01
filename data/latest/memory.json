@@ -1,46 +1,46 @@
 {
-  "asof": "2026-11-29T21:26:22Z",
+  "asof": "2026-12-01T04:10:11Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 60.333,
-      "chg_pct": -0.71
+      "avg": 59.833,
+      "chg_pct": -0.28
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.975,
-      "chg_pct": -0.08
+      "avg": 30.95,
+      "chg_pct": 0.0
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 76.625,
-      "chg_pct": -1.13
+      "avg": 75.875,
+      "chg_pct": -0.33
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 12.2,
-      "chg_pct": -0.72
+      "avg": 12.025,
+      "chg_pct": -0.62
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 42.714,
-      "chg_pct": -0.95
+      "avg": 42.25,
+      "chg_pct": -0.42
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 5.31,
+      "avg": 5.27,
       "chg_pct": -0.38
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
       "avg": 13.765,
-      "chg_pct": 0.42
+      "chg_pct": 0.0
     }
   ],
   "nand_note": {
-    "date": "2026-11-25",
-    "summary": "[News] NVIDIA B300 Lead Times Reportedly Hit 40 Weeks; RTX 60 May Face Delays as Memory Supply Tightens",
-    "url": "https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens/"
+    "date": "2026-12-01",
+    "summary": "[News] SK hynix Eyes Year-End Ohio DRAM Fab Start; Tax Credit Deadline, Intel’s Site and Rivalry with Micron in Play",
+    "url": "https://www.trendforce.com/news/2026/12/01/news-sk-hynix-reportedly-eyes-year-end-ohio-dram-fab-start-tax-credit-deadline-intels-site-and-rivalry-with-micron-in-play/"
   },
   "proxies": {},
   "errors": []
