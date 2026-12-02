@@ -1,6 +1,13 @@
 {
-  "asof": "2026-12-01T21:31:12Z",
+  "asof": "2026-12-02T11:57:50Z",
   "events": [
+    {
+      "date": "2026-12-02",
+      "signal": "composite",
+      "kind": "label_flip",
+      "direction": "down",
+      "detail": "Composite label TIGHTENING -> NEUTRAL"
+    },
     {
       "date": "2026-12-01",
       "signal": "h100_price",
@@ -133,13 +140,6 @@
       "kind": "percentile_cross",
       "direction": "down",
       "detail": "H100 availability entered P9 (90d)"
-    },
-    {
-      "date": "2026-11-11",
-      "signal": "composite",
-      "kind": "label_flip",
-      "direction": "up",
-      "detail": "Composite label NEUTRAL -> TIGHTENING"
     }
   ],
   "errors": []
