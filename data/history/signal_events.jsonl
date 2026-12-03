@@ -121,3 +121,4 @@
 {"date": "2026-11-30", "signal": "availability", "kind": "shock", "direction": "up", "detail": "H100 offers 7d +100%"}
 {"date": "2026-12-01", "signal": "h100_price", "kind": "percentile_cross", "direction": "up", "detail": "H100 market price entered P97 (90d)"}
 {"date": "2026-12-02", "signal": "composite", "kind": "label_flip", "direction": "down", "detail": "Composite label TIGHTENING -> NEUTRAL"}
+{"date": "2026-12-03", "signal": "composite", "kind": "label_flip", "direction": "up", "detail": "Composite label SOFTENING -> NEUTRAL"}
