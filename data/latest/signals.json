@@ -1,23 +1,19 @@
 {
-  "asof": "2026-12-04T21:37:29Z",
+  "asof": "2026-12-05T01:54:16Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 3.0595,
+      "value": 3.2692,
       "unit": "$/hr",
-      "value_fmt": "$3.06",
-      "percentile": 87,
+      "value_fmt": "$3.27",
+      "percentile": 96,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -19.01,
-      "read": "Rich vs its 90-day history, trending down over the last week",
+      "delta_7d_pct": -14.39,
+      "read": "Near 90-day highs, trending down over the last week",
       "tone": "cold",
       "spark": [
-        [
-          "2026-11-05",
-          3.37545
-        ],
         [
           "2026-11-06",
           2.4813
@@ -133,6 +129,10 @@
         [
           "2026-12-04",
           3.05945
+        ],
+        [
+          "2026-12-05",
+          3.2691999999999997
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,20 +140,16 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": 50.0,
+      "value": 91.67,
       "unit": "% (7d)",
-      "value_fmt": "+50.0%",
-      "percentile": 26,
+      "value_fmt": "+91.7%",
+      "percentile": 44,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 50.0,
+      "delta_7d_pct": 91.67,
       "read": "Offers expanding — capacity loosening",
       "tone": "cold",
       "spark": [
-        [
-          "2026-11-05",
-          16
-        ],
         [
           "2026-11-06",
           20
@@ -269,6 +265,10 @@
         [
           "2026-12-04",
           18
+        ],
+        [
+          "2026-12-05",
+          23
         ]
       ],
       "provenance": null
@@ -412,20 +412,16 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.9289,
+      "value": 0.8245,
       "unit": "ratio",
-      "value_fmt": "0.93x",
-      "percentile": 58,
+      "value_fmt": "0.82x",
+      "percentile": 27,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 31.33,
+      "delta_7d_pct": 17.83,
       "read": "Blackwell already at or below H100 compute-price parity, premium widening",
       "tone": "neutral",
       "spark": [
-        [
-          "2026-11-05",
-          0.7961901376112813
-        ],
         [
           "2026-11-06",
           1.076804497642365
@@ -541,6 +537,10 @@
         [
           "2026-12-04",
           0.9288944908398569
+        ],
+        [
+          "2026-12-05",
+          0.8244706273706106
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 48.04,
+    "index": 46.55,
     "label": "NEUTRAL"
   },
   "errors": []
