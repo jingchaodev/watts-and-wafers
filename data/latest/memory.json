@@ -1,10 +1,10 @@
 {
-  "asof": "2026-12-06T21:28:14Z",
+  "asof": "2026-12-08T03:09:06Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 57.833,
-      "chg_pct": -0.8
+      "avg": 56.833,
+      "chg_pct": -0.47
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
@@ -13,23 +13,23 @@
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 73.5,
-      "chg_pct": -0.51
+      "avg": 73.0,
+      "chg_pct": -0.34
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 11.725,
-      "chg_pct": -0.64
+      "avg": 11.525,
+      "chg_pct": -0.86
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 41.107,
-      "chg_pct": -0.22
+      "avg": 40.804,
+      "chg_pct": -0.52
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 5.08,
-      "chg_pct": -0.98
+      "avg": 5.0,
+      "chg_pct": -0.6
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-03",
-    "summary": "[News] Micron “Pretty Much Out” of Mobile NAND, Pivots to AI Storage as Rivals Push Ahead",
-    "url": "https://www.trendforce.com/news/2026/12/03/news-micron-pretty-much-out-of-mobile-nand-pivots-to-ai-storage-as-rivals-push-ahead/"
+    "date": "2026-12-07",
+    "summary": "[News] China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix’s YMTC Patent Deals",
+    "url": "https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals/"
   },
   "proxies": {},
   "errors": []
