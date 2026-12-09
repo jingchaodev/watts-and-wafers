@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-08T03:09:04Z",
-  "n_models": 469,
+  "asof": "2026-12-09T00:17:41Z",
+  "n_models": 476,
   "models": [
     {
       "id": "openai/gpt-5.5-pro",
@@ -815,6 +815,13 @@
       "context": 128000
     },
     {
+      "id": "google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "prompt_usd_per_m": 1.5,
+      "completion_usd_per_m": 7.5,
+      "context": 131072
+    },
+    {
       "id": "~google/gemini-hydrogen-latest",
       "name": "Google: Gemini Hydrogen Latest",
       "prompt_usd_per_m": 1.5,
@@ -1044,13 +1051,6 @@
       "prompt_usd_per_m": 1.0,
       "completion_usd_per_m": 5.0,
       "context": 1050000
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5:batch",
-      "name": "Anthropic: Claude Sonnet 5.5 (batch)",
-      "prompt_usd_per_m": 1.0,
-      "completion_usd_per_m": 5.0,
-      "context": 1000000
     }
   ],
   "frontier_median_completion_usd_per_m": 20.0,
