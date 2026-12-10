@@ -1,23 +1,19 @@
 {
-  "asof": "2026-12-10T04:31:17Z",
+  "asof": "2026-12-10T09:48:32Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 3.263,
+      "value": 3.348,
       "unit": "$/hr",
-      "value_fmt": "$3.26",
-      "percentile": 95,
+      "value_fmt": "$3.35",
+      "percentile": 96,
       "window_days": 90,
-      "direction": "up",
-      "delta_7d_pct": 5.19,
-      "read": "Near 90-day highs, trending up over the last week",
-      "tone": "hot",
+      "direction": "flat",
+      "delta_7d_pct": 0.32,
+      "read": "Near 90-day highs",
+      "tone": "neutral",
       "spark": [
-        [
-          "2026-11-10",
-          2.6067
-        ],
         [
           "2026-11-11",
           2.7346
@@ -133,6 +129,10 @@
         [
           "2026-12-09",
           3.26305
+        ],
+        [
+          "2026-12-10",
+          3.348
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -143,17 +143,13 @@
       "value": 13.64,
       "unit": "% (7d)",
       "value_fmt": "+13.6%",
-      "percentile": 49,
+      "percentile": 50,
       "window_days": 90,
       "direction": "up",
       "delta_7d_pct": 13.64,
       "read": "Offers expanding — capacity loosening",
       "tone": "cold",
       "spark": [
-        [
-          "2026-11-10",
-          35
-        ],
         [
           "2026-11-11",
           9
@@ -268,6 +264,10 @@
         ],
         [
           "2026-12-09",
+          25
+        ],
+        [
+          "2026-12-10",
           25
         ]
       ],
@@ -412,20 +412,16 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.7966,
+      "value": 0.7907,
       "unit": "ratio",
-      "value_fmt": "0.80x",
-      "percentile": 19,
+      "value_fmt": "0.79x",
+      "percentile": 16,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -17.04,
+      "delta_7d_pct": -2.1,
       "read": "Blackwell already at or below H100 compute-price parity, premium narrowing",
       "tone": "neutral",
       "spark": [
-        [
-          "2026-11-10",
-          1.0250028772010589
-        ],
         [
           "2026-11-11",
           0.9770624588605281
@@ -541,6 +537,10 @@
         [
           "2026-12-09",
           0.7965802699927982
+        ],
+        [
+          "2026-12-10",
+          0.7907239396654718
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 46.83,
+    "index": 46.81,
     "label": "NEUTRAL"
   },
   "errors": []
