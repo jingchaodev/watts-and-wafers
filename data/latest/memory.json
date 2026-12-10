@@ -1,35 +1,35 @@
 {
-  "asof": "2026-12-09T00:17:44Z",
+  "asof": "2026-12-10T04:31:16Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 56.5,
-      "chg_pct": -1.05
+      "avg": 55.833,
+      "chg_pct": -0.6
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.85,
-      "chg_pct": 0.0
+      "avg": 30.75,
+      "chg_pct": -0.16
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 73.0,
-      "chg_pct": -0.34
+      "avg": 71.625,
+      "chg_pct": -0.69
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 11.525,
-      "chg_pct": -0.86
+      "avg": 11.263,
+      "chg_pct": -0.99
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 40.804,
-      "chg_pct": -0.52
+      "avg": 40.607,
+      "chg_pct": -0.22
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 5.0,
-      "chg_pct": -0.6
+      "avg": 4.882,
+      "chg_pct": -1.17
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-07",
-    "summary": "[News] China Weighs 3D NAND Bonding Tech Export Curbs, Potentially Affecting Samsung, SK hynix’s YMTC Patent Deals",
-    "url": "https://www.trendforce.com/news/2026/12/07/news-china-weighs-3d-nand-bonding-tech-export-curbs-potentially-affecting-samsung-sk-hynixs-ymtc-patent-deals/"
+    "date": "2026-12-09",
+    "summary": "[Insights] Memory Spot Price Update: 512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs",
+    "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
   },
   "proxies": {},
   "errors": []
