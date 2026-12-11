@@ -1,6 +1,13 @@
 {
-  "asof": "2026-12-10T09:48:32Z",
+  "asof": "2026-12-11T03:37:08Z",
   "events": [
+    {
+      "date": "2026-12-11",
+      "signal": "gen_ratio",
+      "kind": "percentile_cross",
+      "direction": "down",
+      "detail": "B200/H100 (perf-adj) entered P8 (90d)"
+    },
     {
       "date": "2026-12-09",
       "signal": "composite",
@@ -133,13 +140,6 @@
       "kind": "percentile_cross",
       "direction": "down",
       "detail": "H100 market price entered P1 (90d)"
-    },
-    {
-      "date": "2026-11-17",
-      "signal": "availability",
-      "kind": "shock",
-      "direction": "down",
-      "detail": "H100 offers 7d -37%"
     }
   ],
   "errors": []
