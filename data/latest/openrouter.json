@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-10T04:31:14Z",
+  "asof": "2026-12-11T06:46:26Z",
   "n_models": 474,
   "models": [
     {
@@ -353,6 +353,13 @@
       "context": 1048576
     },
     {
+      "id": "~moonshotai/kimi-latest",
+      "name": "MoonshotAI: Kimi Latest",
+      "prompt_usd_per_m": 0.192,
+      "completion_usd_per_m": 15.9,
+      "context": 1048576
+    },
+    {
       "id": "~google/gemini-neon-latest",
       "name": "Google: Gemini Neon Latest",
       "prompt_usd_per_m": 3.0,
@@ -505,13 +512,6 @@
       "prompt_usd_per_m": 2.5,
       "completion_usd_per_m": 12.5,
       "context": 200000
-    },
-    {
-      "id": "~moonshotai/kimi-latest",
-      "name": "MoonshotAI: Kimi Latest",
-      "prompt_usd_per_m": 0.1453,
-      "completion_usd_per_m": 12.2894,
-      "context": 1048576
     },
     {
       "id": "qwen/qwen3.8-max-prime",

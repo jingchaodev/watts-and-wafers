@@ -1,35 +1,35 @@
 {
-  "asof": "2026-12-10T04:31:16Z",
+  "asof": "2026-12-11T06:46:28Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 55.833,
-      "chg_pct": -0.6
+      "avg": 54.833,
+      "chg_pct": -1.79
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.75,
+      "avg": 30.7,
       "chg_pct": -0.16
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 71.625,
-      "chg_pct": -0.69
+      "avg": 70.625,
+      "chg_pct": -1.4
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 11.263,
-      "chg_pct": -0.99
+      "avg": 11.15,
+      "chg_pct": -1.0
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 40.607,
-      "chg_pct": -0.22
+      "avg": 40.321,
+      "chg_pct": -0.7
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.882,
-      "chg_pct": -1.17
+      "avg": 4.82,
+      "chg_pct": -1.27
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-09",
-    "summary": "[Insights] Memory Spot Price Update: 512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs",
-    "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+    "date": "2026-12-08",
+    "summary": "[News] Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ, with HBM and Server DRAM Leading Gains",
+    "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/"
   },
   "proxies": {},
   "errors": []
