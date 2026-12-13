@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-12T06:43:31Z",
+  "asof": "2026-12-13T05:20:52Z",
   "n_models": 466,
   "models": [
     {
@@ -337,13 +337,6 @@
       "prompt_usd_per_m": 4.0,
       "completion_usd_per_m": 20.0,
       "context": 1000000
-    },
-    {
-      "id": "moonshotai/kimi-k3",
-      "name": "MoonshotAI: Kimi K3",
-      "prompt_usd_per_m": 0.192,
-      "completion_usd_per_m": 15.9,
-      "context": 1048576
     },
     {
       "id": "~moonshotai/kimi-latest",
@@ -829,6 +822,13 @@
       "context": 65536
     },
     {
+      "id": "moonshotai/kimi-k3",
+      "name": "MoonshotAI: Kimi K3",
+      "prompt_usd_per_m": 1.5,
+      "completion_usd_per_m": 7.5,
+      "context": 1048576
+    },
+    {
       "id": "mistralai/mistral-medium-3-5",
       "name": "Mistral: Mistral Medium 3.5",
       "prompt_usd_per_m": 1.5,
@@ -969,13 +969,6 @@
       "context": 1040000
     },
     {
-      "id": "z-ai/glm-5.2",
-      "name": "Z.ai: GLM 5.2",
-      "prompt_usd_per_m": 0.007,
-      "completion_usd_per_m": 5.8,
-      "context": 1048576
-    },
-    {
       "id": "moonshotai/kimi-k3.1-pro:batch",
       "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
       "prompt_usd_per_m": 0.372,
@@ -1048,6 +1041,13 @@
     {
       "id": "openai/gpt-6-sol:batch",
       "name": "OpenAI: GPT-6 Sol (batch)",
+      "prompt_usd_per_m": 1.0,
+      "completion_usd_per_m": 5.0,
+      "context": 1050000
+    },
+    {
+      "id": "~openai/gpt-terra-latest",
+      "name": "OpenAI: GPT Terra Latest",
       "prompt_usd_per_m": 1.0,
       "completion_usd_per_m": 5.0,
       "context": 1050000
