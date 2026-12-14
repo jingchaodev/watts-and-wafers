@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-13T05:20:52Z",
+  "asof": "2026-12-14T04:33:29Z",
   "n_models": 466,
   "models": [
     {
@@ -754,14 +754,14 @@
     {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
-      "prompt_usd_per_m": 0.2403,
-      "completion_usd_per_m": 8.1523,
+      "prompt_usd_per_m": 0.23,
+      "completion_usd_per_m": 8.1,
       "context": 1048576
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
-      "prompt_usd_per_m": 0.253,
+      "prompt_usd_per_m": 0.23,
       "completion_usd_per_m": 8.1,
       "context": 1048576
     },
