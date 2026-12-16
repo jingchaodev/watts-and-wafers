@@ -129,3 +129,5 @@
 {"date": "2026-12-11", "signal": "gen_ratio", "kind": "percentile_cross", "direction": "down", "detail": "B200/H100 (perf-adj) entered P8 (90d)"}
 {"date": "2026-12-11", "signal": "composite", "kind": "label_flip", "direction": "up", "detail": "Composite label SOFTENING -> NEUTRAL"}
 {"date": "2026-12-14", "signal": "availability", "kind": "shock", "direction": "up", "detail": "H100 offers 7d +106%"}
+{"date": "2026-12-16", "signal": "h100_price", "kind": "percentile_cross", "direction": "up", "detail": "H100 market price entered P90 (90d)"}
+{"date": "2026-12-16", "signal": "composite", "kind": "label_flip", "direction": "down", "detail": "Composite label NEUTRAL -> SOFTENING"}
