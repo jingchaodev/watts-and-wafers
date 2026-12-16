@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16T21:49:45Z",
+  "asof": "2026-12-16T21:54:40Z",
   "cards": [
     {
       "key": "h100_price",
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 49.05,
+    "index": 48.89,
     "label": "NEUTRAL"
   },
   "errors": []

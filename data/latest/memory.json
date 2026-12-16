@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16T06:46:19Z",
+  "asof": "2026-12-16T21:54:40Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
@@ -23,13 +23,13 @@
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 39.786,
-      "chg_pct": -0.89
+      "avg": 39.8,
+      "chg_pct": -0.85
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.59,
-      "chg_pct": -1.29
+      "avg": 4.58,
+      "chg_pct": -1.51
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-14",
-    "summary": "[News] Korean Giants Cautious on NAND Capex; Samsung Reportedly Eyes Limited Wafer Expansion for 18–24 Months",
-    "url": "https://www.trendforce.com/news/2026/12/14/news-korean-giants-turn-cautious-on-nand-capex-samsung-reportedly-sees-limited-wafer-expansion-for-18-24-months/"
+    "date": "2026-12-16",
+    "summary": "[Insights] Memory Spot Price Update: DDR5 Prices Fall 5.28%; NAND Price Declines Expected to Moderate",
+    "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
   },
   "proxies": {},
   "errors": []

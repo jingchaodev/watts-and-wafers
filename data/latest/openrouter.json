@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16T06:46:16Z",
+  "asof": "2026-12-16T21:54:37Z",
   "n_models": 473,
   "models": [
     {
@@ -262,13 +262,6 @@
       "context": 200000
     },
     {
-      "id": "juice/juice-1",
-      "name": "MagicPath: Juice 1",
-      "prompt_usd_per_m": 4.0,
-      "completion_usd_per_m": 22.0,
-      "context": 32000
-    },
-    {
       "id": "openai/gpt-6.3-astra:batch",
       "name": "OpenAI: GPT-6.3 Astra (batch)",
       "prompt_usd_per_m": 4.0,
@@ -344,6 +337,13 @@
       "prompt_usd_per_m": 4.0,
       "completion_usd_per_m": 20.0,
       "context": 1000000
+    },
+    {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "prompt_usd_per_m": 3.2,
+      "completion_usd_per_m": 17.6,
+      "context": 32000
     },
     {
       "id": "moonshotai/kimi-k3",
