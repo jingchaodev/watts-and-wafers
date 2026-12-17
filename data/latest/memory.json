@@ -1,40 +1,40 @@
 {
-  "asof": "2026-12-16T21:54:40Z",
+  "asof": "2026-12-17T18:37:04Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 52.5,
-      "chg_pct": -1.32
+      "avg": 52.0,
+      "chg_pct": -0.95
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.5,
-      "chg_pct": -0.33
+      "avg": 30.25,
+      "chg_pct": -0.82
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 68.5,
-      "chg_pct": -0.73
+      "avg": 67.5,
+      "chg_pct": -1.46
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 10.725,
-      "chg_pct": -0.92
+      "avg": 10.6,
+      "chg_pct": -1.17
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 39.8,
-      "chg_pct": -0.85
+      "avg": 39.36,
+      "chg_pct": -1.11
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.58,
-      "chg_pct": -1.51
+      "avg": 4.52,
+      "chg_pct": -1.31
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
-      "avg": 14.03,
-      "chg_pct": 0.97
+      "avg": 13.891,
+      "chg_pct": -0.99
     }
   ],
   "nand_note": {
