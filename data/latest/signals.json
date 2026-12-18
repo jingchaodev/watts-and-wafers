@@ -1,18 +1,18 @@
 {
-  "asof": "2026-12-18T18:20:50Z",
+  "asof": "2026-12-18T19:00:46Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 3.3691,
+      "value": 3.4682,
       "unit": "$/hr",
-      "value_fmt": "$3.37",
-      "percentile": 96,
+      "value_fmt": "$3.47",
+      "percentile": 98,
       "window_days": 90,
-      "direction": "flat",
-      "delta_7d_pct": 0.03,
-      "read": "Near 90-day highs",
-      "tone": "neutral",
+      "direction": "up",
+      "delta_7d_pct": 2.98,
+      "read": "Near 90-day highs, trending up over the last week",
+      "tone": "hot",
       "spark": [
         [
           "2026-11-19",
@@ -132,7 +132,7 @@
         ],
         [
           "2026-12-18",
-          3.36905
+          3.46815
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,13 +140,13 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": -30.77,
+      "value": -34.62,
       "unit": "% (7d)",
-      "value_fmt": "-30.8%",
-      "percentile": 26,
+      "value_fmt": "-34.6%",
+      "percentile": 21,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -30.77,
+      "delta_7d_pct": -34.62,
       "read": "Offers thinning — capacity being absorbed",
       "tone": "hot",
       "spark": [
@@ -268,7 +268,7 @@
         ],
         [
           "2026-12-18",
-          18
+          17
         ]
       ],
       "provenance": null
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.7609,
+      "value": 0.7349,
       "unit": "ratio",
-      "value_fmt": "0.76x",
-      "percentile": 8,
+      "value_fmt": "0.73x",
+      "percentile": 7,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -3.14,
+      "delta_7d_pct": -6.45,
       "read": "Blackwell already at or below H100 compute-price parity, premium narrowing",
       "tone": "neutral",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2026-12-18",
-          0.7609201777949273
+          0.7349424404942115
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 48.77,
+    "index": 49.59,
     "label": "NEUTRAL"
   },
   "errors": []
