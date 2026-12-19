@@ -1,18 +1,18 @@
 {
-  "asof": "2026-12-19T18:35:59Z",
+  "asof": "2026-12-19T22:18:19Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 3.0509,
+      "value": 2.7795,
       "unit": "$/hr",
-      "value_fmt": "$3.05",
-      "percentile": 74,
+      "value_fmt": "$2.78",
+      "percentile": 53,
       "window_days": 90,
-      "direction": "up",
-      "delta_7d_pct": 11.01,
-      "read": "Rich vs its 90-day history, trending up over the last week",
-      "tone": "hot",
+      "direction": "flat",
+      "delta_7d_pct": 1.13,
+      "read": "Mid-range vs its 90-day history",
+      "tone": "neutral",
       "spark": [
         [
           "2026-11-20",
@@ -132,7 +132,7 @@
         ],
         [
           "2026-12-19",
-          3.0509
+          2.77955
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,13 +140,13 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": -45.16,
+      "value": -58.06,
       "unit": "% (7d)",
-      "value_fmt": "-45.2%",
-      "percentile": 21,
+      "value_fmt": "-58.1%",
+      "percentile": 12,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -45.16,
+      "delta_7d_pct": -58.06,
       "read": "Offers thinning — capacity being absorbed",
       "tone": "hot",
       "spark": [
@@ -268,7 +268,7 @@
         ],
         [
           "2026-12-19",
-          17
+          13
         ]
       ],
       "provenance": null
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.8355,
+      "value": 0.9101,
       "unit": "ratio",
-      "value_fmt": "0.84x",
-      "percentile": 31,
+      "value_fmt": "0.91x",
+      "percentile": 56,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -14.76,
+      "delta_7d_pct": -7.14,
       "read": "Blackwell already at or below H100 compute-price parity, premium narrowing",
       "tone": "neutral",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2026-12-19",
-          0.835450195024419
+          0.9101068518285335
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 48.04,
+    "index": 49.11,
     "label": "NEUTRAL"
   },
   "errors": []
