@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-18T18:20:47Z",
-  "n_models": 475,
+  "asof": "2026-12-19T17:51:04Z",
+  "n_models": 479,
   "models": [
     {
       "id": "openai/gpt-5.5-pro",
@@ -738,6 +738,20 @@
       "context": 128000
     },
     {
+      "id": "moonshotai/kimi-k3:tee",
+      "name": "MoonshotAI: Kimi K3 (TEE)",
+      "prompt_usd_per_m": 1.85,
+      "completion_usd_per_m": 9.5,
+      "context": 1048576
+    },
+    {
+      "id": "~moonshotai/kimi-latest:tee",
+      "name": "MoonshotAI: Kimi Latest (TEE)",
+      "prompt_usd_per_m": 1.85,
+      "completion_usd_per_m": 9.5,
+      "context": 1048576
+    },
+    {
       "id": "google/gemini-omni-1.2-flash",
       "name": "Google: Gemini Omni 1.2 Flash",
       "prompt_usd_per_m": 1.5,
@@ -820,13 +834,6 @@
       "prompt_usd_per_m": 1.5,
       "completion_usd_per_m": 7.5,
       "context": 131072
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "name": "Google: Gemini Hydrogen Latest",
-      "prompt_usd_per_m": 1.5,
-      "completion_usd_per_m": 7.5,
-      "context": 1048576
     },
     {
       "id": "google/gemini-4-neon:batch",
@@ -1044,13 +1051,6 @@
       "prompt_usd_per_m": 1.0,
       "completion_usd_per_m": 5.0,
       "context": 1050000
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5:batch",
-      "name": "Anthropic: Claude Sonnet 5.5 (batch)",
-      "prompt_usd_per_m": 1.0,
-      "completion_usd_per_m": 5.0,
-      "context": 1000000
     }
   ],
   "frontier_median_completion_usd_per_m": 20.0,
