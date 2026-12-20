@@ -1,16 +1,16 @@
 {
-  "asof": "2026-12-20T17:54:53Z",
+  "asof": "2026-12-20T18:35:54Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 3.3891,
+      "value": 3.3881,
       "unit": "$/hr",
       "value_fmt": "$3.39",
       "percentile": 97,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 8.12,
+      "delta_7d_pct": 8.09,
       "read": "Near 90-day highs, trending up over the last week",
       "tone": "hot",
       "spark": [
@@ -132,7 +132,7 @@
         ],
         [
           "2026-12-20",
-          3.38915
+          3.38815
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,13 +140,13 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": -67.57,
+      "value": -51.35,
       "unit": "% (7d)",
-      "value_fmt": "-67.6%",
-      "percentile": 8,
+      "value_fmt": "-51.4%",
+      "percentile": 26,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -67.57,
+      "delta_7d_pct": -51.35,
       "read": "Offers thinning — capacity being absorbed",
       "tone": "hot",
       "spark": [
@@ -268,7 +268,7 @@
         ],
         [
           "2026-12-20",
-          12
+          18
         ]
       ],
       "provenance": null
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.7464,
+      "value": 0.7466,
       "unit": "ratio",
       "value_fmt": "0.75x",
       "percentile": 8,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -9.95,
+      "delta_7d_pct": -9.92,
       "read": "Blackwell already at or below H100 compute-price parity, premium narrowing",
       "tone": "neutral",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2026-12-20",
-          0.7464076538365078
+          0.7466279533078524
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 49.14,
+    "index": 47.25,
     "label": "NEUTRAL"
   },
   "errors": []
