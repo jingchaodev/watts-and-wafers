@@ -1,46 +1,46 @@
 {
-  "asof": "2026-12-20T22:33:14Z",
+  "asof": "2026-12-21T02:19:44Z",
   "gpus": {
     "H100 SXM": {
       "offers": 14,
-      "total_gpus": 29,
-      "median_dph": 3.3515,
-      "p25_dph": 2.1622,
+      "total_gpus": 22,
+      "median_dph": 2.2356,
+      "p25_dph": 1.7889,
       "min_dph": 1.7344
     },
     "H100 NVL": {
-      "offers": 3,
-      "total_gpus": 3,
-      "median_dph": 3.3778,
-      "p25_dph": 3.3756,
-      "min_dph": 3.3756
+      "offers": 8,
+      "total_gpus": 12,
+      "median_dph": 3.157,
+      "p25_dph": 3.0681,
+      "min_dph": 2.2689
     },
     "H200": {
       "offers": 17,
-      "total_gpus": 53,
+      "total_gpus": 56,
       "median_dph": 4.6064,
-      "p25_dph": 3.9481,
-      "min_dph": 3.2906
+      "p25_dph": 4.3072,
+      "min_dph": 3.1463
     },
     "B200": {
-      "offers": 24,
-      "total_gpus": 92,
+      "offers": 30,
+      "total_gpus": 114,
       "median_dph": 7.5021,
-      "p25_dph": 7.5005,
-      "min_dph": 6.8192
+      "p25_dph": 7.5003,
+      "min_dph": 6.9913
     },
     "A100 SXM4": {
       "offers": 64,
-      "total_gpus": 154,
-      "median_dph": 0.9344,
-      "p25_dph": 0.6704,
-      "min_dph": 0.4074
+      "total_gpus": 146,
+      "median_dph": 0.935,
+      "p25_dph": 0.6689,
+      "min_dph": 0.4415
     },
     "RTX 4090": {
       "offers": 61,
-      "total_gpus": 224,
+      "total_gpus": 227,
       "median_dph": 0.4556,
-      "p25_dph": 0.4037,
+      "p25_dph": 0.4272,
       "min_dph": 0.0687
     },
     "MI300X": {
