@@ -1,46 +1,46 @@
 {
-  "asof": "2026-12-20T17:54:53Z",
+  "asof": "2026-12-21T21:49:54Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 51.333,
-      "chg_pct": -1.28
+      "avg": 50.833,
+      "chg_pct": -0.97
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.15,
-      "chg_pct": -0.33
+      "avg": 30.0,
+      "chg_pct": -0.5
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 67.0,
-      "chg_pct": -0.74
+      "avg": 66.25,
+      "chg_pct": -1.12
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 10.5,
-      "chg_pct": -0.94
+      "avg": 10.4,
+      "chg_pct": -0.95
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 39.0,
-      "chg_pct": -0.92
+      "avg": 38.8,
+      "chg_pct": -0.51
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.46,
-      "chg_pct": -1.33
+      "avg": 4.4,
+      "chg_pct": -1.35
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
       "avg": 13.849,
-      "chg_pct": -0.3
+      "chg_pct": 0.0
     }
   ],
   "nand_note": {
-    "date": "2026-12-14",
-    "summary": "[News] Korean Giants Cautious on NAND Capex; Samsung Reportedly Eyes Limited Wafer Expansion for 18–24 Months",
-    "url": "https://www.trendforce.com/news/2026/12/14/news-korean-giants-turn-cautious-on-nand-capex-samsung-reportedly-sees-limited-wafer-expansion-for-18-24-months/"
+    "date": "2026-12-16",
+    "summary": "[News] IEDM 2026 Highlights: Samsung’s 16-Layer 3D DRAM, SK hynix’s Capacitorless 4F² DRAM, and TSMC’s A14",
+    "url": "https://www.trendforce.com/news/2026/12/16/news-iedm-2026-highlights-samsungs-16-layer-3d-dram-sk-hynixs-capacitorless-4f%c2%b2-dram-and-tsmcs-a14/"
   },
   "proxies": {},
   "errors": []
