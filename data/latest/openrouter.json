@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-21T21:49:52Z",
+  "asof": "2026-12-22T20:00:18Z",
   "n_models": 488,
   "models": [
     {
@@ -598,6 +598,13 @@
       "context": 1048576
     },
     {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "prompt_usd_per_m": 2.0,
+      "completion_usd_per_m": 10.0,
+      "context": 1000000
+    },
+    {
       "id": "anthropic/claude-sonnet-5.6",
       "name": "Anthropic: Claude Sonnet 5.6",
       "prompt_usd_per_m": 2.0,
@@ -1043,13 +1050,6 @@
       "name": "Z.ai: GLM 5.3 (TEE)",
       "prompt_usd_per_m": 1.8,
       "completion_usd_per_m": 5.75,
-      "context": 1048576
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:batch",
-      "name": "MoonshotAI: Kimi K3.1 Pro (batch)",
-      "prompt_usd_per_m": 0.372,
-      "completion_usd_per_m": 5.583,
       "context": 1048576
     }
   ],
