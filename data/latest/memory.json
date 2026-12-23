@@ -1,35 +1,35 @@
 {
-  "asof": "2026-12-22T20:00:20Z",
+  "asof": "2026-12-23T19:41:31Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 50.167,
-      "chg_pct": -1.31
+      "avg": 49.5,
+      "chg_pct": -1.33
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 30.0,
-      "chg_pct": 0.0
+      "avg": 29.9,
+      "chg_pct": -0.33
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 66.0,
-      "chg_pct": -0.38
+      "avg": 65.5,
+      "chg_pct": -0.76
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 10.313,
-      "chg_pct": -0.84
+      "avg": 10.2,
+      "chg_pct": -1.1
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 38.56,
-      "chg_pct": -0.62
+      "avg": 38.3,
+      "chg_pct": -0.67
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.34,
-      "chg_pct": -1.36
+      "avg": 4.28,
+      "chg_pct": -1.38
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-21",
-    "summary": "[News] TSMC Reportedly Explores 3D Memory Foundry Role Through Capacitorless Designs and Vertical Stacking",
-    "url": "https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/"
+    "date": "2026-12-23",
+    "summary": "[Insights] Memory Spot Price Update: DRAM Selling Pressure Mounts as DDR5 2Gx8 Prices Slide 16% Since Early December",
+    "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
   },
   "proxies": {},
   "errors": []

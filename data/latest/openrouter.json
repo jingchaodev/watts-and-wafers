@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-22T20:00:18Z",
-  "n_models": 488,
+  "asof": "2026-12-23T19:41:29Z",
+  "n_models": 489,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -164,6 +164,13 @@
       "context": 200000
     },
     {
+      "id": "openai/gpt-5.6-sol",
+      "name": "OpenAI: GPT-5.6 Sol",
+      "prompt_usd_per_m": 5.5,
+      "completion_usd_per_m": 33.0,
+      "context": 1050000
+    },
+    {
       "id": "sakana/fugu-ultra-v2",
       "name": "Sakana: Fugu Ultra v2",
       "prompt_usd_per_m": 5.0,
@@ -173,13 +180,6 @@
     {
       "id": "openai/gpt-5.6-sol-pro",
       "name": "OpenAI: GPT-5.6 Sol Pro",
-      "prompt_usd_per_m": 5.0,
-      "completion_usd_per_m": 30.0,
-      "context": 1050000
-    },
-    {
-      "id": "openai/gpt-5.6-sol",
-      "name": "OpenAI: GPT-5.6 Sol",
       "prompt_usd_per_m": 5.0,
       "completion_usd_per_m": 30.0,
       "context": 1050000
@@ -267,6 +267,13 @@
       "prompt_usd_per_m": 5.0,
       "completion_usd_per_m": 25.0,
       "context": 200000
+    },
+    {
+      "id": "juice/juice-1",
+      "name": "MagicPath: Juice 1",
+      "prompt_usd_per_m": 4.0,
+      "completion_usd_per_m": 22.0,
+      "context": 32000
     },
     {
       "id": "anthropic/claude-opus-5.6",
@@ -365,13 +372,6 @@
       "prompt_usd_per_m": 4.0,
       "completion_usd_per_m": 20.0,
       "context": 1000000
-    },
-    {
-      "id": "juice/juice-1",
-      "name": "MagicPath: Juice 1",
-      "prompt_usd_per_m": 3.2,
-      "completion_usd_per_m": 17.6,
-      "context": 32000
     },
     {
       "id": "moonshotai/kimi-k3",
@@ -815,24 +815,24 @@
       "context": 1048576
     },
     {
+      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+      "prompt_usd_per_m": 4.35,
+      "completion_usd_per_m": 8.7,
+      "context": 1048576
+    },
+    {
       "id": "~moonshotai/kimi-pro-latest",
       "name": "MoonshotAI: Kimi Pro Latest",
-      "prompt_usd_per_m": 0.2298,
-      "completion_usd_per_m": 8.991,
+      "prompt_usd_per_m": 0.3,
+      "completion_usd_per_m": 8.0,
       "context": 1048576
     },
     {
       "id": "moonshotai/kimi-k3.1-pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
-      "prompt_usd_per_m": 0.2298,
-      "completion_usd_per_m": 8.991,
-      "context": 1048576
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
-      "name": "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
-      "prompt_usd_per_m": 4.35,
-      "completion_usd_per_m": 8.7,
+      "prompt_usd_per_m": 0.3,
+      "completion_usd_per_m": 8.0,
       "context": 1048576
     },
     {
