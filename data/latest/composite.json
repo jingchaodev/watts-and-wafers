@@ -1,14 +1,14 @@
 {
-  "asof": "2026-12-24T11:41:31Z",
-  "index": 45.24,
+  "asof": "2026-12-24T18:56:08Z",
+  "index": 46.03,
   "label": "NEUTRAL",
   "signals": [
     {
       "key": "gpu_availability",
       "weight": 0.35,
-      "z": 0.992,
+      "z": 1.164,
       "direction": "up",
-      "detail": "H100-class offers 20 (-4.8% vs prior)"
+      "detail": "H100-class offers 18 (-10.0% vs prior)"
     },
     {
       "key": "token_economics",
@@ -27,7 +27,7 @@
     {
       "key": "gpu_price",
       "weight": 0.15,
-      "z": 1.117,
+      "z": 1.137,
       "direction": "up",
       "detail": "H100-class median $/hr 2.98 (7d mean)"
     }
