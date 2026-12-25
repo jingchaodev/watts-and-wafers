@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-24T19:39:16Z",
+  "asof": "2026-12-25T19:26:22Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
@@ -38,9 +38,9 @@
     }
   ],
   "nand_note": {
-    "date": "2026-12-23",
-    "summary": "[Insights] Memory Spot Price Update: DRAM Selling Pressure Mounts as DDR5 2Gx8 Prices Slide 16% Since Early December",
-    "url": "https://www.trendforce.com/news/2026/12/23/insights-memory-spot-price-update-dram-selling-pressure-mounts-as-ddr5-2gx8-prices-slide-16-since-early-december/"
+    "date": "2026-12-24",
+    "summary": "[News] SK hynix Reportedly Winds Down 128-Layer NAND Production After Seven Years Amid Enterprise SSD Push",
+    "url": "https://www.trendforce.com/news/2026/12/24/news-sk-hynix-reportedly-winds-down-128-layer-nand-production-after-seven-years-amid-enterprise-ssd-push/"
   },
   "proxies": {},
   "errors": []
