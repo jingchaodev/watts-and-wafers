@@ -1,17 +1,17 @@
 {
-  "asof": "2026-12-25T06:26:11Z",
+  "asof": "2026-12-25T14:53:16Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 2.7691,
+      "value": 2.5932,
       "unit": "$/hr",
-      "value_fmt": "$2.77",
-      "percentile": 53,
+      "value_fmt": "$2.59",
+      "percentile": 26,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -14.41,
-      "read": "Mid-range vs its 90-day history, trending down over the last week",
+      "delta_7d_pct": -19.85,
+      "read": "Cheap vs its 90-day history, trending down over the last week",
       "tone": "cold",
       "spark": [
         [
@@ -132,7 +132,7 @@
         ],
         [
           "2026-12-25",
-          2.7691
+          2.5932
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.9135,
+      "value": 0.9755,
       "unit": "ratio",
-      "value_fmt": "0.91x",
-      "percentile": 58,
+      "value_fmt": "0.98x",
+      "percentile": 74,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 16.84,
+      "delta_7d_pct": 24.77,
       "read": "Blackwell already at or below H100 compute-price parity, premium widening",
       "tone": "neutral",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2026-12-25",
-          0.9135414033440469
+          0.9755080595403364
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 43.0,
+    "index": 42.63,
     "label": "SOFTENING"
   },
   "errors": []
