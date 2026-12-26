@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-25T19:26:20Z",
-  "n_models": 490,
+  "asof": "2026-12-26T18:19:51Z",
+  "n_models": 495,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -297,13 +297,6 @@
       "context": 1048576
     },
     {
-      "id": "~moonshotai/kimi-pro-latest:tee",
-      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
-      "prompt_usd_per_m": 4.0,
-      "completion_usd_per_m": 20.0,
-      "context": 1048576
-    },
-    {
       "id": "openai/gpt-6.2-astra-pro:batch",
       "name": "OpenAI: GPT-6.2 Astra Pro (batch)",
       "prompt_usd_per_m": 4.0,
@@ -330,13 +323,6 @@
       "prompt_usd_per_m": 4.0,
       "completion_usd_per_m": 20.0,
       "context": 1000000
-    },
-    {
-      "id": "moonshotai/kimi-k3.1-pro:tee",
-      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-      "prompt_usd_per_m": 4.0,
-      "completion_usd_per_m": 20.0,
-      "context": 1048576
     },
     {
       "id": "google/gemini-4-argon",
@@ -626,6 +612,13 @@
       "context": 1000000
     },
     {
+      "id": "~moonshotai/kimi-pro-latest:tee",
+      "name": "MoonshotAI: Kimi Pro Latest (TEE)",
+      "prompt_usd_per_m": 2.0,
+      "completion_usd_per_m": 10.0,
+      "context": 1048576
+    },
+    {
       "id": "openai/gpt-6.2-sol-pro",
       "name": "OpenAI: GPT-6.2 Sol Pro",
       "prompt_usd_per_m": 2.0,
@@ -642,6 +635,13 @@
     {
       "id": "google/gemini-4-carbon:batch",
       "name": "Google: Gemini 4 Carbon (batch)",
+      "prompt_usd_per_m": 2.0,
+      "completion_usd_per_m": 10.0,
+      "context": 1048576
+    },
+    {
+      "id": "moonshotai/kimi-k3.1-pro:tee",
+      "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
       "prompt_usd_per_m": 2.0,
       "completion_usd_per_m": 10.0,
       "context": 1048576
