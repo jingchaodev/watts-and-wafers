@@ -136,3 +136,4 @@
 {"date": "2026-12-20", "signal": "gen_ratio", "kind": "percentile_cross", "direction": "down", "detail": "B200/H100 (perf-adj) entered P8 (90d)"}
 {"date": "2026-12-20", "signal": "availability", "kind": "percentile_cross", "direction": "down", "detail": "H100 availability entered P8 (90d)"}
 {"date": "2026-12-23", "signal": "composite", "kind": "label_flip", "direction": "down", "detail": "Composite label NEUTRAL -> SOFTENING"}
+{"date": "2026-12-26", "signal": "availability", "kind": "shock", "direction": "up", "detail": "H100 offers 7d +115%"}
