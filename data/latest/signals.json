@@ -1,16 +1,16 @@
 {
-  "asof": "2026-12-27T18:34:22Z",
+  "asof": "2026-12-27T18:56:46Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 2.6894,
+      "value": 2.9616,
       "unit": "$/hr",
-      "value_fmt": "$2.69",
-      "percentile": 40,
+      "value_fmt": "$2.96",
+      "percentile": 64,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -20.07,
+      "delta_7d_pct": -11.98,
       "read": "Mid-range vs its 90-day history, trending down over the last week",
       "tone": "cold",
       "spark": [
@@ -132,7 +132,7 @@
         ],
         [
           "2026-12-27",
-          2.68945
+          2.9616
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,15 +140,15 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": -23.53,
+      "value": 17.65,
       "unit": "% (7d)",
-      "value_fmt": "-23.5%",
-      "percentile": 12,
+      "value_fmt": "+17.6%",
+      "percentile": 33,
       "window_days": 90,
-      "direction": "down",
-      "delta_7d_pct": -23.53,
-      "read": "Offers thinning — capacity being absorbed",
-      "tone": "hot",
+      "direction": "up",
+      "delta_7d_pct": 17.65,
+      "read": "Offers expanding — capacity loosening",
+      "tone": "cold",
       "spark": [
         [
           "2026-11-28",
@@ -268,7 +268,7 @@
         ],
         [
           "2026-12-27",
-          13
+          20
         ]
       ],
       "provenance": null
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.9406,
+      "value": 0.8542,
       "unit": "ratio",
-      "value_fmt": "0.94x",
-      "percentile": 63,
+      "value_fmt": "0.85x",
+      "percentile": 37,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 25.11,
+      "delta_7d_pct": 13.61,
       "read": "Blackwell already at or below H100 compute-price parity, premium widening",
       "tone": "cold",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2026-12-27",
-          0.940596590380933
+          0.8541624459751487
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,8 +683,8 @@
     }
   ],
   "composite": {
-    "index": 45.76,
-    "label": "NEUTRAL"
+    "index": 43.23,
+    "label": "SOFTENING"
   },
   "errors": []
 }
