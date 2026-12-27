@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-27T13:37:38Z",
-  "index": 45.84,
+  "asof": "2026-12-27T18:34:21Z",
+  "index": 45.76,
   "label": "NEUTRAL",
   "signals": [
     {
@@ -13,16 +13,16 @@
     {
       "key": "token_economics",
       "weight": 0.25,
-      "z": -2.105,
+      "z": -2.07,
       "direction": "down",
       "detail": "frontier $/M completion 20.0 (latest)"
     },
     {
       "key": "memory",
       "weight": 0.25,
-      "z": -1.563,
+      "z": -1.621,
       "direction": "down",
-      "detail": "DDR5 16Gb spot avg 49.905 (7d mean)"
+      "detail": "DDR5 16Gb spot avg 49.595 (7d mean)"
     },
     {
       "key": "gpu_price",
