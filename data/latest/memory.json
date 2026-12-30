@@ -1,46 +1,46 @@
 {
-  "asof": "2026-12-29T20:56:38Z",
+  "asof": "2026-12-30T20:25:19Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 49.141,
-      "chg_pct": -0.05
+      "avg": 48.398,
+      "chg_pct": -1.51
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
-      "avg": 29.65,
-      "chg_pct": 0.0
+      "avg": 29.6,
+      "chg_pct": -0.17
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 63.625,
-      "chg_pct": -1.36
+      "avg": 61.75,
+      "chg_pct": -2.95
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 10.025,
-      "chg_pct": -0.74
+      "avg": 9.925,
+      "chg_pct": -1.0
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 37.9,
-      "chg_pct": -0.53
+      "avg": 37.6,
+      "chg_pct": -0.79
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.17,
-      "chg_pct": -0.95
+      "avg": 4.13,
+      "chg_pct": -0.96
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
-      "avg": 13.849,
-      "chg_pct": 0.0
+      "avg": 13.837,
+      "chg_pct": -0.09
     }
   ],
   "nand_note": {
-    "date": "2026-12-29",
-    "summary": "[News] CXMT’s Surprise Pentagon Delisting: Implications for Apple, Global Memory Sourcing, and Its Growth Prospects",
-    "url": "https://www.trendforce.com/news/2026/12/29/news-cxmts-surprise-pentagon-delisting-implications-for-apple-global-memory-sourcing-and-its-growth-prospects/"
+    "date": "2026-12-30",
+    "summary": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
+    "url": "https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race/"
   },
   "proxies": {},
   "errors": []

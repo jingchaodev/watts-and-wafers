@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-29T20:56:35Z",
+  "asof": "2026-12-30T20:25:17Z",
   "n_models": 491,
   "models": [
     {
@@ -1046,10 +1046,10 @@
       "context": 1000000
     },
     {
-      "id": "amazon/ergo-1.0:tee",
-      "name": "Amazon Ergo (TEE)",
-      "prompt_usd_per_m": 1.6,
-      "completion_usd_per_m": 5.05,
+      "id": "z-ai/glm-5.2",
+      "name": "Z.ai: GLM 5.2",
+      "prompt_usd_per_m": 0.065,
+      "completion_usd_per_m": 5.2,
       "context": 1048576
     }
   ],
