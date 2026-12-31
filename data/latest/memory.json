@@ -1,46 +1,46 @@
 {
-  "asof": "2026-12-30T20:25:19Z",
+  "asof": "2026-12-31T20:40:25Z",
   "dram_spot": [
     {
       "item": "DDR5 16Gb (2Gx8) 4800/5600",
-      "avg": 48.398,
-      "chg_pct": -1.51
+      "avg": 47.729,
+      "chg_pct": -1.38
     },
     {
       "item": "DDR5 16Gb (2Gx8) eTT",
       "avg": 29.6,
-      "chg_pct": -0.17
+      "chg_pct": 0.0
     },
     {
       "item": "DDR4 16Gb (2Gx8) 3200",
-      "avg": 61.75,
-      "chg_pct": -2.95
+      "avg": 60.625,
+      "chg_pct": -1.82
     },
     {
       "item": "DDR4 16Gb (2Gx8) eTT",
-      "avg": 9.925,
-      "chg_pct": -1.0
+      "avg": 9.838,
+      "chg_pct": -0.88
     },
     {
       "item": "DDR4 8Gb (1Gx8) 3200",
-      "avg": 37.6,
-      "chg_pct": -0.79
+      "avg": 37.4,
+      "chg_pct": -0.53
     },
     {
       "item": "DDR4 8Gb (1Gx8) eTT",
-      "avg": 4.13,
-      "chg_pct": -0.96
+      "avg": 4.1,
+      "chg_pct": -0.73
     },
     {
       "item": "DDR3 4Gb 512Mx8 1600/1866",
       "avg": 13.837,
-      "chg_pct": -0.09
+      "chg_pct": 0.0
     }
   ],
   "nand_note": {
-    "date": "2026-12-30",
-    "summary": "[News] SK hynix Reportedly Eyes 2027 sHBM Prototype, Joining Samsung and Micron in 3D DRAM Race",
-    "url": "https://www.trendforce.com/news/2026/12/30/news-sk-hynix-reportedly-eyes-2027-shbm-prototype-joining-samsung-and-micron-in-3d-dram-race/"
+    "date": "2026-12-31",
+    "summary": "[News] Samsung Reportedly Plans High-NA EUV Validation in 2027, Targets Industry-First DRAM Mass Production in 2028",
+    "url": "https://www.trendforce.com/news/2026/12/31/news-samsung-reportedly-plans-high-na-euv-validation-in-2027-targets-industry-first-dram-mass-production-in-2028/"
   },
   "proxies": {},
   "errors": []

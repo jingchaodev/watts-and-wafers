@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-30T20:25:17Z",
-  "n_models": 491,
+  "asof": "2026-12-31T20:40:22Z",
+  "n_models": 489,
   "models": [
     {
       "id": "openai/gpt-6.2-cyber",
@@ -1018,13 +1018,6 @@
       "context": 1040000
     },
     {
-      "id": "~z-ai/glm-latest:tee",
-      "name": "Z.ai: GLM Latest (TEE)",
-      "prompt_usd_per_m": 1.8,
-      "completion_usd_per_m": 5.75,
-      "context": 1048576
-    },
-    {
       "id": "z-ai/glm-5.3:tee",
       "name": "Z.ai: GLM 5.3 (TEE)",
       "prompt_usd_per_m": 1.8,
@@ -1050,6 +1043,13 @@
       "name": "Z.ai: GLM 5.2",
       "prompt_usd_per_m": 0.065,
       "completion_usd_per_m": 5.2,
+      "context": 1048576
+    },
+    {
+      "id": "amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "prompt_usd_per_m": 1.6,
+      "completion_usd_per_m": 5.05,
       "context": 1048576
     }
   ],
