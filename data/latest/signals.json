@@ -1,10 +1,10 @@
 {
-  "asof": "2027-01-02T01:17:40Z",
+  "asof": "2027-01-02T07:51:04Z",
   "cards": [
     {
       "key": "h100_price",
       "title": "H100 market price",
-      "value": 2.8233,
+      "value": 2.8232,
       "unit": "$/hr",
       "value_fmt": "$2.82",
       "percentile": 59,
@@ -132,7 +132,7 @@
         ],
         [
           "2027-01-02",
-          2.8232999999999997
+          2.82315
         ]
       ],
       "provenance": "history includes external tracker data until own series reaches 90d"
@@ -140,13 +140,13 @@
     {
       "key": "availability",
       "title": "H100 availability",
-      "value": 100.0,
+      "value": 60.0,
       "unit": "% (7d)",
-      "value_fmt": "+100.0%",
-      "percentile": 71,
+      "value_fmt": "+60.0%",
+      "percentile": 48,
       "window_days": 90,
       "direction": "up",
-      "delta_7d_pct": 100.0,
+      "delta_7d_pct": 60.0,
       "read": "Offers expanding — capacity loosening",
       "tone": "cold",
       "spark": [
@@ -268,7 +268,7 @@
         ],
         [
           "2027-01-02",
-          30
+          24
         ]
       ],
       "provenance": null
@@ -412,13 +412,13 @@
     {
       "key": "gen_ratio",
       "title": "B200/H100 (perf-adj)",
-      "value": 0.896,
+      "value": 0.8961,
       "unit": "ratio",
       "value_fmt": "0.90x",
       "percentile": 51,
       "window_days": 90,
       "direction": "down",
-      "delta_7d_pct": -11.14,
+      "delta_7d_pct": -11.13,
       "read": "Blackwell already at or below H100 compute-price parity, premium narrowing",
       "tone": "cold",
       "spark": [
@@ -540,7 +540,7 @@
         ],
         [
           "2027-01-02",
-          0.8960037898912622
+          0.8960513964897366
         ]
       ],
       "provenance": "fixed conservative coefficient 3.2 (MLPerf)"
@@ -683,7 +683,7 @@
     }
   ],
   "composite": {
-    "index": 39.96,
+    "index": 42.22,
     "label": "SOFTENING"
   },
   "errors": []
